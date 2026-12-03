@@ -15,17 +15,20 @@ While optimized to parse raw text dumps extracted from Nintendo 3DS ROMs and `.g
 * **Hardware-Accelerated Inference:** Powered by `CTranslate2` with `INT8` quantization for fast, low-RAM offline processing. Automatically detects and leverages CUDA (NVIDIA GPUs) when available.
 * **Automated Safety Fallback:** Rigorously verifies tag integrity post-unmasking. If a neural model drops or corrupts a control code, the tool discards the translated line and retains the original to guarantee file stability.
 * **Dynamic Multi-Language Support:** Interactive CLI menu providing one-click setup and on-demand model conversion for **9 target languages**:
-  * Portuguese
-  * Spanish
-  * French
-  * Italian
-  * German
-  * Japanese
-  * Chinese (Simplified — `cmn_Hans`)
-  * Chinese (Traditional — `cmn_Hant`)
-  * Korean
-  * Arabic
-  * Polish
+  * 🇵🇹 Portuguese
+  * 🇪🇸 Spanish
+  * 🇫🇷 French
+  * 🇮🇹 Italian
+  * 🇩🇪 German
+  * 🇯🇵 Japanese
+  * 🇨🇳 Chinese (Simplified — `cmn_Hans`)
+  * 🇹🇼 Chinese (Traditional — `cmn_Hant`)
+  * 🇰🇷 Korean
+  * 🇸🇦 Arabic
+  * 🇵🇱 Polish
+
+
+
 * **Stream I/O Alignment:** Preserves exact leading/trailing whitespaces and native OS line endings (`\r\n` / `\n`) to prevent buffer overflows in target game UI boxes.
 
 ---
