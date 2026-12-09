@@ -45,4 +45,4 @@ No Game Assets Included: This repository contains only source code for text proc
 
 Utility Software: Users are responsible for providing their own legally obtained text dumps.
 
-<!-- Watashi wa watashi sore dake -->
+<!-- watashi wa watashi sore dake -->
