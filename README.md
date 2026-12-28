@@ -5,7 +5,7 @@ A high-performance, offline game translation framework built in Python. Powered 
 
 A high-performance, offline game translation framework built in Python. Powered by **CTranslate2 (INT8 quantization)** and **Helsinki-NLP neural models**, this tool automates context-aware, multi-language translation for game scripts while strictly protecting low-level engine syntax, variables, and memory pointers.
 
-While optimized to parse raw text dumps extracted from Nintendo 3DS ROMs and `.garc` archives (such as Pokémon Gen 6/7 titles), this pipeline is **fully game-agnostic**. It operates universally on any plain text (`.txt`) script containing custom control codes or embedded engine variables.
+While originally designed to parse complex binary text dumps and proprietary game archives, this pipeline is fully engine-agnostic. It operates universally on any plain text (`.txt`) script containing custom control codes or embedded engine variables.
 
 ---
 
@@ -14,7 +14,7 @@ While optimized to parse raw text dumps extracted from Nintendo 3DS ROMs and `.g
 * **Zero-Breakage Variable Protection:** Utilizes a Regex AST-style parsing engine to mask game variables (`[VAR ...]`), memory index pointers (`[~ 0]`), and escape characters (`\c`, `\n`, `/a`). Placeholders are safely restored post-translation to prevent ROM crashes.
 * **Hardware-Accelerated Inference:** Powered by `CTranslate2` with `INT8` quantization for fast, low-RAM offline processing. Automatically detects and leverages CUDA (NVIDIA GPUs) when available.
 * **Automated Safety Fallback:** Rigorously verifies tag integrity post-unmasking. If a neural model drops or corrupts a control code, the tool discards the translated line and retains the original to guarantee file stability.
-* **Dynamic Multi-Language Support:** Interactive CLI menu providing one-click setup and on-demand model conversion for **9 target languages**:
+* **Dynamic Multi-Language Support:** Interactive CLI menu providing one-click setup and on-demand model conversion for **11 target languages**:
   * 🇪🇸 Spanish
   * 🇫🇷 French
   * 🇮🇹 Italian
